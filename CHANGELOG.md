@@ -1,3 +1,9 @@
+## [0.2.8](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.7...v0.2.8) (2026-12-02)
+
+### Other changes
+
+* require Node 24 for development and CI ([#448](https://github.com/zextras/carbonio-tasks-ui/issues/448)) ([690c8cd](https://github.com/zextras/carbonio-tasks-ui/commit/690c8cd9b1057fb1bd89a3435b998d6711d42f6d))
+
 ## [0.2.7](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.6...v0.2.7) (2026-12-01)
 
 ### Other changes
