@@ -1,3 +1,9 @@
+## [0.2.11](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.10...v0.2.11) (2026-12-09)
+
+### Other changes
+
+* **deps:** lock file maintenance ([#450](https://github.com/zextras/carbonio-tasks-ui/issues/450)) ([2e183dd](https://github.com/zextras/carbonio-tasks-ui/commit/2e183ddc6b3f5dc65570374f71013078fc7a9345))
+
 ## [0.2.10](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.9...v0.2.10) (2026-12-08)
 
 ### Other changes
