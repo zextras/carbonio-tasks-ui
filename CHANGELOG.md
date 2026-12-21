@@ -1,3 +1,9 @@
+## [0.2.18](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.17...v0.2.18) (2026-12-21)
+
+### Other changes
+
+* **deps:** update devdependencies (weekly) ([#458](https://github.com/zextras/carbonio-tasks-ui/issues/458)) ([09cb991](https://github.com/zextras/carbonio-tasks-ui/commit/09cb991fba1c51cd2c5d1f90e796d805d2619f8b))
+
 ## [0.2.17](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.16...v0.2.17) (2026-12-21)
 
 ### Other changes
