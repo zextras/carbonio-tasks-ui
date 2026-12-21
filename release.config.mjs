@@ -50,15 +50,6 @@ export default {
 				}
 			}
 		],
-		['@semantic-release/npm', { npmPublish: false }],
-		['@semantic-release/changelog', { changelogFile: 'CHANGELOG.md' }],
-		[
-			'@semantic-release/git',
-			{
-				assets: ['package.json', 'CHANGELOG.md'],
-				message: 'chore(release): ${nextRelease.version} [skip ci]'
-			}
-		],
 		'@semantic-release/github'
 	]
 };
