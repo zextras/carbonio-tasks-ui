@@ -1,3 +1,9 @@
+## [0.2.21](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.20...v0.2.21) (2026-12-22)
+
+### Other changes
+
+* **deps:** update dependency zextras/jenkins-lib-common to v5.6.11 ([#463](https://github.com/zextras/carbonio-tasks-ui/issues/463)) ([76e439d](https://github.com/zextras/carbonio-tasks-ui/commit/76e439db59bacfff2851af34578b9154fe6c1c54))
+
 ## [0.2.20](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.19...v0.2.20) (2026-12-21)
 
 ### Other changes
