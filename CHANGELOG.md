@@ -1,3 +1,7 @@
+> This file is no longer updated: the last entry is 0.2.21.
+> The notes of the later releases are on the
+> [GitHub releases page](https://github.com/zextras/carbonio-tasks-ui/releases).
+
 ## [0.2.21](https://github.com/zextras/carbonio-tasks-ui/compare/v0.2.20...v0.2.21) (2026-12-22)
 
 ### Other changes
